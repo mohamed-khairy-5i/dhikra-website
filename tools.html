@@ -35,9 +35,12 @@
 <style>
 .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
 .tool-panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow-sm)}
-.tool-panel h2{display:flex;align-items:center;gap:10px;font-family:var(--font-ar-display);font-size:1.35rem;margin:0 0 4px;color:var(--ink)}
-body.dark-mode .tool-panel h2{color:var(--ivory)}
-.tool-panel h2 i{color:var(--gold)}
+.tool-panel h2,
+.tool-panel [data-hl="2"]{display:flex;align-items:center;gap:10px;font-family:var(--font-ar-display);font-size:1.35rem;margin:0 0 4px;color:var(--ink)}
+body.dark-mode .tool-panel h2,
+body.dark-mode .tool-panel [data-hl="2"]{color:var(--ivory)}
+.tool-panel h2 i,
+.tool-panel [data-hl="2"] i{color:var(--gold)}
 .tool-panel .muted{color:var(--muted);font-size:.9rem;margin:0 0 18px}
 /* Qibla */
 .compass{position:relative;width:220px;height:220px;margin:10px auto;border-radius:50%;
@@ -195,7 +198,7 @@ body.dark-mode .hijri-big{color:var(--emerald-soft)}
         </div>
       </div>
       <div class="footer-col">
-        <h4><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h4>
+        <h3 data-hl="4"><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h3>
         <a href="adhkar-sabah.html"><span class="lang-ar">أذكار الصباح</span><span class="lang-en">Morning</span></a>
         <a href="adhkar-masaa.html"><span class="lang-ar">أذكار المساء</span><span class="lang-en">Evening</span></a>
         <a href="adhkar-nawm.html"><span class="lang-ar">أذكار النوم</span><span class="lang-en">Sleep</span></a>

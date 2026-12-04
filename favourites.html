@@ -34,8 +34,10 @@
 <style>
 .fav-empty{text-align:center;padding:60px 20px;max-width:460px;margin:0 auto}
 .fav-empty .ico{font-size:3.2rem;color:var(--gold);opacity:.7;margin-bottom:16px}
-.fav-empty h2{font-family:var(--font-ar-display);color:var(--ink);margin:0 0 8px}
-body.dark-mode .fav-empty h2{color:var(--ivory)}
+.fav-empty h2,
+.fav-empty [data-hl="2"]{font-family:var(--font-ar-display);color:var(--ink);margin:0 0 8px}
+body.dark-mode .fav-empty h2,
+body.dark-mode .fav-empty [data-hl="2"]{color:var(--ivory)}
 .fav-empty p{color:var(--muted);margin:0 0 22px}
 </style>
 </head>
@@ -113,7 +115,7 @@ body.dark-mode .fav-empty h2{color:var(--ivory)}
         </div>
       </div>
       <div class="footer-col">
-        <h4><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h4>
+        <h3 data-hl="4"><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h3>
         <a href="adhkar-sabah.html"><span class="lang-ar">أذكار الصباح</span><span class="lang-en">Morning</span></a>
         <a href="adhkar-masaa.html"><span class="lang-ar">أذكار المساء</span><span class="lang-en">Evening</span></a>
         <a href="adhkar-nawm.html"><span class="lang-ar">أذكار النوم</span><span class="lang-en">Sleep</span></a>

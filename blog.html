@@ -44,8 +44,10 @@
 .post-card:hover .thumb img{transform:scale(1.05)}
 .post-card .body{padding:22px;display:flex;flex-direction:column;flex:1}
 .post-tag{align-self:flex-start;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-family:var(--font-en);font-weight:700;margin-bottom:8px}
-.post-card h2{font-family:var(--font-ar-display);font-size:1.3rem;color:var(--ink);margin:0 0 8px;line-height:1.4}
-body.dark-mode .post-card h2{color:var(--ivory)}
+.post-card h2,
+.post-card [data-hl="2"]{font-family:var(--font-ar-display);font-size:1.3rem;color:var(--ink);margin:0 0 8px;line-height:1.4}
+body.dark-mode .post-card h2,
+body.dark-mode .post-card [data-hl="2"]{color:var(--ivory)}
 .post-card p{color:var(--muted);font-size:.95rem;margin:0 0 16px;flex:1}
 .post-meta{display:flex;align-items:center;gap:14px;font-size:.82rem;color:var(--muted);margin-top:auto}
 .post-meta a{color:var(--emerald-soft);font-weight:600}
@@ -170,7 +172,7 @@ body.dark-mode .post-card .read{color:var(--emerald-soft)}
         </div>
       </div>
       <div class="footer-col">
-        <h4><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h4>
+        <h3 data-hl="4"><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h3>
         <a href="adhkar-sabah.html"><span class="lang-ar">أذكار الصباح</span><span class="lang-en">Morning</span></a>
         <a href="adhkar-masaa.html"><span class="lang-ar">أذكار المساء</span><span class="lang-en">Evening</span></a>
         <a href="adhkar-nawm.html"><span class="lang-ar">أذكار النوم</span><span class="lang-en">Sleep</span></a>

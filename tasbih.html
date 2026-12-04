@@ -55,6 +55,7 @@ body.dark-mode .tasbih-word{color:var(--emerald-soft)}
   position:absolute;z-index:2;transition:transform .12s var(--ease-spring)}
 body.dark-mode .tap-zone{background:radial-gradient(circle at 30% 25%,rgba(63,143,118,.28),rgba(15,42,34,.5))}
 .tap-zone:active{transform:scale(.95)}
+.tasbih-center{z-index:3;pointer-events:none}
 .tasbih-controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}
 .dhikr-select{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px 0}
 .dhikr-select button{border:1px solid var(--line);background:var(--surface);color:var(--ink);
@@ -65,7 +66,7 @@ body.dark-mode .dhikr-select button{color:var(--ivory)}
 .goal-select button{border:1px solid var(--line);background:transparent;color:var(--muted);
   padding:6px 16px;border-radius:999px;cursor:pointer;font-family:var(--font-en);font-weight:600;transition:.2s}
 .goal-select button.active{background:var(--gold);color:#20160a;border-color:var(--gold)}
-.tasbih-stats{display:flex;gap:14px;justify-content:center;margin-top:24px}
+.tasbih-stats{display:flex;gap:10px;justify-content:center;margin-top:24px;flex-wrap:wrap}@media(max-width:400px){.tasbih-stat{min-width:0;flex:1 1 90px;padding:12px 10px}}
 .tasbih-stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 20px;min-width:110px}
 .tasbih-stat b{display:block;font-family:var(--font-en);font-size:1.6rem;color:var(--emerald)}
 body.dark-mode .tasbih-stat b{color:var(--emerald-soft)}
@@ -193,7 +194,7 @@ body.dark-mode .tasbih-stat b{color:var(--emerald-soft)}
         </div>
       </div>
       <div class="footer-col">
-        <h4><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h4>
+        <h3 data-hl="4"><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h3>
         <a href="adhkar-sabah.html"><span class="lang-ar">أذكار الصباح</span><span class="lang-en">Morning</span></a>
         <a href="adhkar-masaa.html"><span class="lang-ar">أذكار المساء</span><span class="lang-en">Evening</span></a>
         <a href="adhkar-nawm.html"><span class="lang-ar">أذكار النوم</span><span class="lang-en">Sleep</span></a>

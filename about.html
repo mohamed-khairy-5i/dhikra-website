@@ -58,12 +58,16 @@
 .mission-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
 .mission-card .m-ico{width:58px;height:58px;margin:0 auto 16px;border-radius:16px;display:grid;place-items:center;background:rgba(27,94,74,.12);color:var(--emerald);font-size:1.4rem}
 body.dark-mode .mission-card .m-ico{background:rgba(63,143,118,.18);color:var(--emerald-soft)}
-.mission-card h3{margin:0 0 8px;color:var(--ink);font-size:1.12rem}
-body.dark-mode .mission-card h3{color:var(--ivory)}
+.mission-card h3,
+.mission-card [data-hl="3"]{margin:0 0 8px;color:var(--ink);font-size:1.12rem}
+body.dark-mode .mission-card h3,
+body.dark-mode .mission-card [data-hl="3"]{color:var(--ivory)}
 .mission-card p{margin:0;color:var(--muted);line-height:1.9;font-size:.95rem}
 .about-prose{max-width:760px;margin:0 auto}
-.about-prose h2{font-size:var(--step-2);margin:0 0 14px;color:var(--ink)}
-body.dark-mode .about-prose h2{color:var(--ivory)}
+.about-prose h2,
+.about-prose [data-hl="2"]{font-size:var(--step-2);margin:0 0 14px;color:var(--ink)}
+body.dark-mode .about-prose h2,
+body.dark-mode .about-prose [data-hl="2"]{color:var(--ivory)}
 .about-prose p{color:var(--muted);line-height:2.1;margin:0 0 18px}
 .source-list{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:12px}
 .source-list li{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--muted);line-height:1.8}
@@ -72,8 +76,10 @@ body.dark-mode .source-list li i{color:var(--emerald-soft)}
 .about-founder{max-width:760px;margin:44px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;display:flex;gap:22px;align-items:center}
 @media(max-width:600px){.about-founder{flex-direction:column;text-align:center}}
 .founder-avatar{width:82px;height:82px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#1b5e4a,#0f2a22);color:#fff;font-size:1.8rem;font-family:'Amiri',serif}
-.about-founder h3{margin:0 0 4px;color:var(--ink)}
-body.dark-mode .about-founder h3{color:var(--ivory)}
+.about-founder h3,
+.about-founder [data-hl="3"]{margin:0 0 4px;color:var(--ink)}
+body.dark-mode .about-founder h3,
+body.dark-mode .about-founder [data-hl="3"]{color:var(--ivory)}
 .about-founder p{margin:0;color:var(--muted);line-height:1.9}
 </style>
 </head>
@@ -132,7 +138,7 @@ body.dark-mode .about-founder h3{color:var(--ivory)}
       <div class="mission-grid">
         <div class="mission-card">
           <div class="m-ico"><i class="fas fa-book-quran"></i></div>
-          <h3><span class="lang-ar">مصادر صحيحة</span><span class="lang-en">Authentic sources</span></h3>
+          <h2 data-hl="3"><span class="lang-ar">مصادر صحيحة</span><span class="lang-en">Authentic sources</span></h2>
           <p><span class="lang-ar">كل ذِكر مأخوذ من القرآن والحديث الصحيح، دون إضافةٍ أو تحريف.</span><span class="lang-en">Every dhikr comes from the Qur'an and authentic hadith — nothing added or altered.</span></p>
         </div>
         <div class="mission-card">

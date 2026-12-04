@@ -1,5 +1,5 @@
 /* ذِكْرَى service worker — offline-first for a fast, ad-free, private experience */
-const CACHE = 'dhikra-v9';
+const CACHE = 'dhikra-v11';
 const CORE = [
   './',
   './index.html',

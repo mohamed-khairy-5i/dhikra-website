@@ -38,10 +38,14 @@
 .priv-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(27,94,74,.1);color:var(--emerald);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600;font-size:.92rem}
 body.dark-mode .priv-badge{background:rgba(63,143,118,.16);color:var(--emerald-soft)}
 .priv-block{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-bottom:16px}
-.priv-block h2{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:1.18rem;color:var(--ink)}
-body.dark-mode .priv-block h2{color:var(--ivory)}
-.priv-block h2 i{color:var(--emerald)}
-body.dark-mode .priv-block h2 i{color:var(--emerald-soft)}
+.priv-block h2,
+.priv-block [data-hl="2"]{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:1.18rem;color:var(--ink)}
+body.dark-mode .priv-block h2,
+body.dark-mode .priv-block [data-hl="2"]{color:var(--ivory)}
+.priv-block h2 i,
+.priv-block [data-hl="2"] i{color:var(--emerald)}
+body.dark-mode .priv-block h2 i,
+body.dark-mode .priv-block [data-hl="2"] i{color:var(--emerald-soft)}
 .priv-block p{margin:0 0 10px;color:var(--muted);line-height:2}
 .priv-block ul{margin:8px 0 0;padding-inline-start:22px;color:var(--muted);line-height:2}
 .priv-updated{text-align:center;color:var(--muted);font-size:.88rem;margin-top:26px}
@@ -161,7 +165,7 @@ body.dark-mode .priv-block h2 i{color:var(--emerald-soft)}
         </div>
       </div>
       <div class="footer-col">
-        <h4><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h4>
+        <h3 data-hl="4"><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h3>
         <a href="adhkar-sabah.html"><span class="lang-ar">أذكار الصباح</span><span class="lang-en">Morning</span></a>
         <a href="adhkar-masaa.html"><span class="lang-ar">أذكار المساء</span><span class="lang-en">Evening</span></a>
         <a href="adhkar-nawm.html"><span class="lang-ar">أذكار النوم</span><span class="lang-en">Sleep</span></a>

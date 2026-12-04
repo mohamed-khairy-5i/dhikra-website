@@ -162,7 +162,8 @@
   width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center; font-size: 1.5rem;
   background: linear-gradient(135deg, var(--gold-soft), var(--gold)); color: var(--ink);
 }
-.smart-card h3 { font-size: var(--step-1); margin-bottom: 4px; }
+.smart-card h3 ,
+.smart-card [data-hl="3"] { font-size: var(--step-1); margin-bottom: 4px; }
 .smart-card p { color: var(--text-muted); font-size: 0.92rem; }
 .smart-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .streak-badge {
@@ -211,7 +212,8 @@ body.dark-mode .dotd-text { color: var(--ivory); }
 }
 .tasbih-grid { display: grid; gap: 34px; align-items: center; grid-template-columns: 1fr; }
 @media (min-width: 860px) { .tasbih-grid { grid-template-columns: 1fr 320px; } }
-.tasbih-demo h2 { color: #fff; font-size: var(--step-3); margin-bottom: 14px; }
+.tasbih-demo h2 ,
+.tasbih-demo [data-hl="2"] { color: #fff; font-size: var(--step-3); margin-bottom: 14px; }
 .tasbih-demo p { color: rgba(255,255,255,0.75); margin-bottom: 22px; max-width: 480px; }
 .tasbih-widget { text-align: center; }
 .tasbih-btn {
@@ -229,7 +231,8 @@ body.dark-mode .dotd-text { color: var(--ivory); }
 /* feature list */
 .feat { display: flex; gap: 16px; align-items: flex-start; }
 .feat .fi { width: 46px; height: 46px; flex:0 0 46px; border-radius: 13px; display: grid; place-items: center; background: var(--emerald-tint); color: var(--emerald); font-size: 1.1rem; }
-.feat h4 { font-size: 1.1rem; margin-bottom: 4px; }
+.feat h4 ,
+.feat [data-hl="4"] { font-size: 1.1rem; margin-bottom: 4px; }
 .feat p { color: var(--text-muted); font-size: 0.92rem; }
 
 /* verse of the day */
@@ -243,7 +246,8 @@ body.dark-mode .dotd-text { color: var(--ivory); }
 
 /* final CTA */
 .final-cta { background: linear-gradient(135deg, var(--emerald), var(--ink-2)); color: #fff; border-radius: var(--radius-lg); text-align: center; padding: clamp(40px, 7vw, 80px) 24px; position: relative; overflow: hidden; }
-.final-cta h2 { color: #fff; font-size: var(--step-3); margin-bottom: 14px; }
+.final-cta h2 ,
+.final-cta [data-hl="2"] { color: #fff; font-size: var(--step-3); margin-bottom: 14px; }
 .final-cta p { color: rgba(255,255,255,0.82); max-width: 520px; margin: 0 auto 28px; }
 
 /* ===== Site index (crawlable section map for users + sitelinks) ===== */
@@ -261,7 +265,8 @@ html[lang="en"] .site-index .idx-row:hover { transform: translateX(6px); }
   font-size: 1.35rem; background: var(--emerald-tint); color: var(--emerald);
 }
 .site-index .idx-body { flex: 1; min-width: 0; }
-.site-index .idx-body h3 { font-size: var(--step-1); margin-bottom: 3px; color: var(--ink); }
+.site-index .idx-body h3 ,
+.site-index .idx-body [data-hl="3"] { font-size: var(--step-1); margin-bottom: 3px; color: var(--ink); }
 .site-index .idx-body p { color: var(--text-muted); font-size: 0.92rem; margin: 0; }
 .site-index .idx-arrow { color: var(--gold); font-size: 1.1rem; flex: 0 0 auto; opacity: .6; transition: opacity .25s, transform .25s; }
 .site-index .idx-row:hover .idx-arrow { opacity: 1; transform: translateX(-4px); }
@@ -346,7 +351,7 @@ body.dark-mode .final-cta .btn-gold { color: #10241d; }
       <div class="left">
         <div class="clock-icon"><i class="fas fa-clock" id="smart-icon"></i></div>
         <div>
-          <h3 id="smart-title"><span class="lang-ar">أذكار الصباح</span></h3>
+          <h2 id="smart-title" data-hl="3"><span class="lang-ar">أذكار الصباح</span></h2>
           <p id="smart-sub"><span class="lang-ar">حسب وقتك الآن، هذه أنسب الأذكار لتبدأ بها.</span><span class="lang-en">Based on your time now, this is the best set to begin with.</span></p>
         </div>
       </div>
@@ -378,7 +383,7 @@ body.dark-mode .final-cta .btn-gold { color: #10241d; }
       <h2 class="section-title" data-reveal><span class="lang-ar">القلب المشغول ينسى أن يذكر</span><span class="lang-en">A busy heart forgets to remember</span></h2>
       <p class="section-sub" data-reveal><span class="lang-ar">في زحمة اليوم نُضيّع الطمأنينة التي وعدنا الله بها في الذكر. صمّمنا ذِكْرَى ليعيدك إلى حصنك: أذكار صحيحة موثّقة المصدر، بلا تشتيت، بلا إعلانات، وبأدوات تجعل المداومة سهلة وممتعة.</span><span class="lang-en">In the rush of the day we lose the peace Allah promised in remembrance. We built Dhikra to bring you back to your fortress: authentic, sourced adhkar — no clutter, no ads, and tools that make consistency easy and rewarding.</span></p>
       <div class="grid grid-3">
-        <div class="feat" data-reveal><span class="fi"><i class="fas fa-shield-halved"></i></span><div><h4><span class="lang-ar">مصادر موثّقة</span><span class="lang-en">Verified sources</span></h4><p><span class="lang-ar">كل ذكر مقرون بفضله ومصدره من القرآن والسنّة الصحيحة.</span><span class="lang-en">Every dhikr paired with its virtue and authentic source.</span></p></div></div>
+        <div class="feat" data-reveal><span class="fi"><i class="fas fa-shield-halved"></i></span><div><h3 data-hl="4"><span class="lang-ar">مصادر موثّقة</span><span class="lang-en">Verified sources</span></h3><p><span class="lang-ar">كل ذكر مقرون بفضله ومصدره من القرآن والسنّة الصحيحة.</span><span class="lang-en">Every dhikr paired with its virtue and authentic source.</span></p></div></div>
         <div class="feat" data-reveal data-delay="1"><span class="fi"><i class="fas fa-bolt"></i></span><div><h4><span class="lang-ar">سريع وخفيف</span><span class="lang-en">Fast & light</span></h4><p><span class="lang-ar">يفتح فوراً ويعمل حتى بدون إنترنت — بدون إعلانات ولا تتبّع.</span><span class="lang-en">Opens instantly and works offline — no ads, no tracking.</span></p></div></div>
         <div class="feat" data-reveal data-delay="2"><span class="fi"><i class="fas fa-list-check"></i></span><div><h4><span class="lang-ar">يتتبّع تقدّمك</span><span class="lang-en">Tracks your progress</span></h4><p><span class="lang-ar">اضغط لتُحصي، وشاهد تقدّمك في كل جلسة يُحفظ تلقائياً.</span><span class="lang-en">Tap to count and watch your session progress — saved automatically.</span></p></div></div>
       </div>
@@ -604,7 +609,7 @@ body.dark-mode .final-cta .btn-gold { color: #10241d; }
         </div>
       </div>
       <div class="footer-col">
-        <h4><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h4>
+        <h3 data-hl="4"><span class="lang-ar">الأذكار</span><span class="lang-en">Adhkar</span></h3>
         <a href="adhkar-sabah.html"><span class="lang-ar">أذكار الصباح</span><span class="lang-en">Morning</span></a>
         <a href="adhkar-masaa.html"><span class="lang-ar">أذكار المساء</span><span class="lang-en">Evening</span></a>
         <a href="adhkar-nawm.html"><span class="lang-ar">أذكار النوم</span><span class="lang-en">Sleep</span></a>
