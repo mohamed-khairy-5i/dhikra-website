@@ -17,7 +17,7 @@
 /duas            /duas-quran.html      301
 
 # dev/build files kept in the repo but not published (404 like the production build)
-/README.md  /404.html  404
-/REPORT.md  /404.html  404
-/netlify.toml  /404.html  404
-/scripts/*  /404.html  404
+/README.md  /404.html  404!
+/REPORT.md  /404.html  404!
+/netlify.toml  /404.html  404!
+/scripts/*  /404.html  404!
